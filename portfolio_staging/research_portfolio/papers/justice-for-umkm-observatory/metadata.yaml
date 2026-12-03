@@ -1,0 +1,36 @@
+paper_id: jfuo-018
+repository_name: justice-for-umkm-observatory
+repository_url: https://github.com/bsdkijc-dev/justice-for-umkm-observatory
+title: 'Access to Justice and Micro-Small Enterprise Resilience Under PP 7/2021: Empirical
+  Pipeline of the Justice for UMKM Observatory'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Empirical Research Paper
+keywords:
+- access-to-justice
+- economic-justice
+- empirical-legal-studies
+- indonesian-law
+- jupyter-notebook
+- msme
+abstract: 'This empirical research paper examines Micro, small, and medium enterprises
+  (UMKM) face structural legal and dispute-resolution barriers affecting enterprise
+  survival. Grounded directly in the `justice-for-umkm-observatory` repository (100
+  files; primary language: Python), we address the research question: How do legal
+  and institutional access-to-justice mechanisms relate to UMKM resilience and growth
+  under Indonesian Government Regulation PP 7/2021? The implemented artifact comprises
+  16 Python modules, 0 JavaScript/Apps Script files, 15 structured CSV datasets, and
+  12 Jupyter notebooks. Technical verification in a clean sandbox environment recorded:
+  9 passed in 1.84s We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Relies on macro/regional proxy indicators rather
+  than firm-level longitudinal court docket linkage.) without extrapolating unverified
+  empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Small Business Economics / Indonesian Journal of Law and Economics
+  Review
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/justice-for-umkm-observatory
+dataset_url: https://doi.org/10.34740/kaggle/ds/13596972
+last_verified: '2026-12-03'

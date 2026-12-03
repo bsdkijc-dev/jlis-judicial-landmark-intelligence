@@ -1,0 +1,41 @@
+= Pemilahan Kasasi: Keabsahan Keputusan Pejabat Tata Usaha Negara Berbasis Algoritma =
+{| class="wikitable"
+|-
+! ID
+| IJC-CAS-010
+|-
+! Mode
+| MODE 3 — CASSATION TRIAGE
+|-
+! Chamber / Domain
+| TUN / Administrative Disputes / Algorithmic Governance
+|-
+! Reference
+| Berkas Kasasi No. 54 K/TUN/2026
+|-
+! Confidentiality
+| INTERNAL
+|-
+! Review status
+| NEEDS REVIEW
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Uji legalitas penerbitan KTUN otomatis melalui sistem AI terhadap asas kecermatan dan motivasi (AUPB).
+
+== Established ==
+SK Penolakan Izin diterbitkan sepenuhnya oleh sistem tanpa verifikasi manusia (zero human review).
+
+== Supported inference ==
+Pelanggaran asas kecermatan dan motivasi karena ketiadaan penjelasan rasional keputusan (explainability).
+
+== Unknown / not established ==
+Parameter bobot teknis algoritma internal kementerian pengembang.
+
+== Atomic claims ==
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_3_CASSATION_TRIAGE]]

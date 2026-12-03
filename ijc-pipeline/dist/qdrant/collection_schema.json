@@ -1,0 +1,7 @@
+{
+  "collection_name": "ijc_judicial_knowledge",
+  "vectors_config": {
+    "size": 384,
+    "distance": "Cosine"
+  }
+}

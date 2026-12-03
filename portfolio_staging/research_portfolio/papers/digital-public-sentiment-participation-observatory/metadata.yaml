@@ -1,0 +1,35 @@
+paper_id: dsppo-023
+repository_name: digital-public-sentiment-participation-observatory
+repository_url: https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory
+title: 'Linking Public Sentiment, Stakeholder Participation, and Ex-Post Regulatory
+  Impact Assessment in Indonesian Judicial Policy: DSPPO v1.1'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Empirical Research Paper
+keywords:
+- duckdb
+- indonesia
+- judicial-policy
+- open-governance
+- public-participation
+- python
+abstract: 'This empirical research paper examines Judicial policy evaluations rarely
+  integrate structured public sentiment and stakeholder participation signals. Grounded
+  directly in the `digital-public-sentiment-participation-observatory` repository
+  (115 files; primary language: Python), we address the research question: How can
+  public sentiment and stakeholder participation metrics be systematically integrated
+  into ex-post judicial Regulatory Impact Assessment? The implemented artifact comprises
+  14 Python modules, 0 JavaScript/Apps Script files, 47 structured CSV datasets, and
+  6 Jupyter notebooks. Technical verification in a clean sandbox environment recorded:
+  3 passed in 0.02s We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Phase-0/v1.1 pilot scope; external social/public
+  data representativeness constraints apply.) without extrapolating unverified empirical
+  claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Government Information Quarterly / Policy & Internet
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory
+dataset_url: https://doi.org/10.34740/kaggle/ds/13629285
+last_verified: '2026-12-03'

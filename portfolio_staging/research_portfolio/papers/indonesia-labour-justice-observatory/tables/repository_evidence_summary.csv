@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory,GitHub API
+Primary Language,Python,GitHub API
+License,NOASSERTION,GitHub API
+Total Files,58,Local Clone Audit
+Python Modules (.py),17,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),3,Local Clone Audit
+Jupyter Notebooks (.ipynb),6,Local Clone Audit
+Test Files,3,Local Clone Audit
+Sandbox Pytest Result,5 passed in 1.01s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13594780,CITATION.cff

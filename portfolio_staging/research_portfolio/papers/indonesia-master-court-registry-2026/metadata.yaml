@@ -1,0 +1,35 @@
+paper_id: imcr-2026-013
+repository_name: indonesia-master-court-registry-2026
+repository_url: https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026
+title: 'Indonesia Master Court Registry 2026: A Canonical Relational Dataset of 906
+  Verified Courts Across Four Judicial Environments'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Data Paper
+keywords:
+- cc-by-4
+- court-registry
+- indonesian-courts
+- judicial-statistics
+- open-data
+- perkusi
+abstract: 'This data paper examines Indonesian court identifiers, jurisdictions, and
+  institutional names vary across decrees, statistics, and web portals. Grounded directly
+  in the `indonesia-master-court-registry-2026` repository (104 files; primary language:
+  Python), we address the research question: How can 906 Indonesian courts across
+  General, Religious, Administrative, and Military jurisdictions be canonically reconciled
+  with 2026 PERKUSI data? The implemented artifact comprises 37 Python modules, 0
+  JavaScript/Apps Script files, 46 structured CSV datasets, and 0 Jupyter notebooks.
+  Technical verification in a clean sandbox environment recorded: No automated pytest
+  suite is present in the repository. We document the implemented architecture, data
+  provenance, verified outputs, and explicit limitations (No automated pytest suite
+  in repository; requires periodic updates upon creation of new appellate or district
+  courts.) without extrapolating unverified empirical claims.'
+manuscript_status: Draft Manuscript
+journal_target: Scientific Data (Nature) / Data in Brief (Elsevier)
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026
+dataset_url: https://doi.org/10.34740/kaggle/ds/13410482
+last_verified: '2026-12-03'

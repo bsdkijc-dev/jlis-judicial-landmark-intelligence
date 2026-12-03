@@ -1,0 +1,34 @@
+paper_id: plko-022
+repository_name: peoples-legal-knowledge-observatory
+repository_url: https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory
+title: 'People''s Legal Knowledge Observatory (PLKO): Transforming Verified Indonesian
+  Legal Sources Across Twelve Domains into Traceable Plain-Language Resources'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Computational Legal Research Paper
+keywords:
+- access-to-justice
+- indonesian-law
+- json-schema
+- legal-literacy
+- open-knowledge
+- plain-language
+abstract: 'This computational legal research paper examines Statutory and regulatory
+  texts in Indonesia are technically dense, limiting public legal literacy. Grounded
+  directly in the `peoples-legal-knowledge-observatory` repository (122 files; primary
+  language: Python), we address the research question: How can verified Indonesian
+  legal sources across 12 domains be transformed into source-traceable plain-language
+  legal literacy resources? The implemented artifact comprises 4 Python modules, 1
+  JavaScript/Apps Script files, 2 structured CSV datasets, and 8 Jupyter notebooks.
+  Technical verification in a clean sandbox environment recorded: 6 passed in 0.22s
+  We document the implemented architecture, data provenance, verified outputs, and
+  explicit limitations (Version 0.1.0; plain-language readability requires human legal-literacy
+  user testing.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Artificial Intelligence and Law / Computer Law & Security Review
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory
+dataset_url: https://doi.org/10.34740/kaggle/ds/13599037
+last_verified: '2026-12-03'

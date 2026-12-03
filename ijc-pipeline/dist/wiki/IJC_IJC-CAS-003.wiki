@@ -1,0 +1,47 @@
+= Pemilahan Kasasi: Keabsahan Akuisisi Bukti Elektronik vs Penilaian Fakta =
+{| class="wikitable"
+|-
+! ID
+| IJC-CAS-003
+|-
+! Mode
+| MODE 3 — CASSATION TRIAGE
+|-
+! Chamber / Domain
+| PIDANA / Pidana Khusus / Hukum Acara
+|-
+! Reference
+| Berkas Kasasi No. 89 K/Pid.Sus/2026
+|-
+! Confidentiality
+| INTERNAL
+|-
+! Review status
+| NEEDS REVIEW
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Pengujian hukum Pasal 5-6 UU ITE & Pasal 235-242 KUHAP baru: pembedaan syarat keabsahan bukti elektronik dari fakta.
+
+== Established ==
+Ekstraksi log diperoleh tanpa berita acara penyitaan dan tanpa izin penggeledahan.
+
+== Supported inference ==
+Potensi pelanggaran due process of law dalam akuisisi bukti digital.
+
+== Unknown / not established ==
+Apakah pelanggaran akuisisi membatalkan seluruh konstruksi dakwaan penipuan.
+
+== Atomic claims ==
+* '''IJC-CLM-0005''' (LEGAL_RULE, NEEDS REVIEW): Akuisisi bukti elektronik tanpa izin penggeledahan atau berita acara melanggar Pasal 235 KUHAP 2025.
+** IJC-EVD-002 [NORMALIZED, PASS]: IdP Cloud Authentication Audit Logs (CSV Export)
+
+== Related questions ==
+* IJC-Q-0003: Apakah perolehan bukti elektronik tanpa surat izin penggeledahan dan berita acara penyitaan melanggar hukum acara?
+* IJC-Q-0005: Apakah keberatan kasasi terkait hasil uji ahli deepfake merupakan Question of Law atau Fact?
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_3_CASSATION_TRIAGE]]

@@ -1,0 +1,35 @@
+paper_id: jti-2025-010
+repository_name: judicial-transparency-indonesia-2025
+repository_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2025
+title: 'An Auditable Open Dataset for Financial Transparency Analysis of the Supreme
+  Court of Indonesia: FY 2025'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Data Paper
+keywords:
+- audit-dataset
+- cc-by-4
+- financial-reconciliation
+- judicial-transparency
+- mahkamah-agung
+- open-data
+abstract: 'This data paper examines Audited Indonesian Supreme Court financial statements
+  are published as static PDFs, hindering programmatic fiscal analysis. Grounded directly
+  in the `judicial-transparency-indonesia-2025` repository (37 files; primary language:
+  Shell), we address the research question: How can FY 2025 audited financial statements
+  of Mahkamah Agung RI be extracted into reconciled, zero-imputation open datasets?
+  The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps Script files,
+  20 structured CSV datasets, and 0 Jupyter notebooks. Technical verification in a
+  clean sandbox environment recorded: No automated pytest suite is present in the
+  repository. We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Relies on shell-based workflow without an automated
+  Python pytest validation suite in the repo.) without extrapolating unverified empirical
+  claims.'
+manuscript_status: Draft Manuscript
+journal_target: Scientific Data (Nature) / Data in Brief (Elsevier)
+doi: 10.5281/zenodo.24420276
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2025
+dataset_url: https://doi.org/10.34740/kaggle/ds/13382383
+last_verified: '2026-12-03'

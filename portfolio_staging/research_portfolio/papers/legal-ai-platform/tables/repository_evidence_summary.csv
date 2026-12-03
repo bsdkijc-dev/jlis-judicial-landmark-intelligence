@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/legal-ai-platform,GitHub API
+Primary Language,None,GitHub API
+License,MIT,GitHub API
+Total Files,30,Local Clone Audit
+Python Modules (.py),0,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),4,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,0,Local Clone Audit
+Sandbox Pytest Result,No automated pytest suite is present in the repository.,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24420017,CITATION.cff
+Verified Kaggle DOIs,None,CITATION.cff

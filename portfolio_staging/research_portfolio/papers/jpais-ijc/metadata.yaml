@@ -1,0 +1,31 @@
+paper_id: jpais-ijc-002
+repository_name: jpais-ijc
+repository_url: https://github.com/bsdkijc-dev/jpais-ijc
+title: 'JPAIS-IJC: A Modular Micro-Agent Architecture for Indonesian Judicial Case
+  Classification, Legal Knowledge Graphs, and AI Evaluation'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Software Paper
+keywords:
+- Software Paper
+- Indonesian Judiciary
+- Judicial Open Data
+abstract: 'This software paper examines Monolithic legal AI pipelines are difficult
+  to audit, evaluate, and maintain across heterogeneous judicial tasks. Grounded directly
+  in the `jpais-ijc` repository (564 files; primary language: Python), we address
+  the research question: How can judicial AI capabilities be decomposed into independent,
+  testable micro-agents (Modules 05-10) with shared evaluation harnesses? The implemented
+  artifact comprises 211 Python modules, 0 JavaScript/Apps Script files, 0 structured
+  CSV datasets, and 0 Jupyter notebooks. Technical verification in a clean sandbox
+  environment recorded: 14 errors in 0.32s We document the implemented architecture,
+  data provenance, verified outputs, and explicit limitations (Missing CITATION.cff
+  and LICENSE file; 14 pytest collection errors in sandbox without module-specific
+  virtual environments.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: SoftwareX (Elsevier) / Journal of Open Source Software (JOSS)
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/jpais-ijc
+dataset_url: null
+last_verified: '2026-12-03'

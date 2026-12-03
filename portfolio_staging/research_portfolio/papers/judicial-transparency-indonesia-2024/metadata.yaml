@@ -1,0 +1,35 @@
+paper_id: jti-2024-011
+repository_name: judicial-transparency-indonesia-2024
+repository_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2024
+title: 'Reproducible Financial Data Extraction and Reconciliation for Judicial Institutional
+  Transparency: FY 2024'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Data Paper
+keywords:
+- audit-dataset
+- cc-by-4
+- financial-reconciliation
+- judicial-transparency
+- mahkamah-agung
+- open-data
+abstract: 'This data paper examines Annual judicial financial reports lack standardized
+  machine-readable schemas for multi-year institutional transparency audits. Grounded
+  directly in the `judicial-transparency-indonesia-2024` repository (37 files; primary
+  language: Shell), we address the research question: How can FY 2024 Mahkamah Agung
+  RI financial statements be structured and reconciled for reproducible year-on-year
+  comparison? The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps
+  Script files, 20 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: No automated pytest suite is present in
+  the repository. We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (No automated Python pytest suite; cross-year
+  schema alignment depends on source report consistency.) without extrapolating unverified
+  empirical claims.'
+manuscript_status: Draft Manuscript
+journal_target: Data in Brief (Elsevier) / Journal of Open Humanities Data
+doi: 10.5281/zenodo.24420270
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2024
+dataset_url: https://doi.org/10.34740/kaggle/ds/13383255
+last_verified: '2026-12-03'

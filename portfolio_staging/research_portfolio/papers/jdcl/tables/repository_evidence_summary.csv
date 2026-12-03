@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/jdcl,GitHub API
+Primary Language,Python,GitHub API
+License,None,GitHub API
+Total Files,111,Local Clone Audit
+Python Modules (.py),45,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),6,Local Clone Audit
+Jupyter Notebooks (.ipynb),9,Local Clone Audit
+Test Files,15,Local Clone Audit
+Sandbox Pytest Result,============================== 17 passed in 0.69s ==============================,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13626072; 10.34740/kaggle/dsv/22717577; 10.34740/kaggle/dsv/22717582,CITATION.cff

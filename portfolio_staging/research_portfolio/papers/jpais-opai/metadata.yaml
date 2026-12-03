@@ -1,0 +1,34 @@
+paper_id: jpais-opai-007
+repository_name: jpais-opai
+repository_url: https://github.com/bsdkijc-dev/jpais-opai
+title: 'JPAIS-OPAI: Governance Charters, Agent Role Specifications, and Validation
+  Scaffolding for Multi-Agent Legal AI Research'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Technical Report / Research Note
+keywords:
+- ai-governance
+- claude-code
+- github-actions
+- knowledge-management
+- legal-ai
+- multi-agent-systems
+abstract: 'This technical report / research note examines Multi-agent AI research
+  organizations risk role drift, unverified outputs, and inconsistent governance across
+  projects. Grounded directly in the `jpais-opai` repository (46 files; primary language:
+  Python), we address the research question: How can explicit governance charters,
+  agent role definitions, and validation scripts structure multi-agent judicial AI
+  research? The implemented artifact comprises 2 Python modules, 0 JavaScript/Apps
+  Script files, 1 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: 2 passed in 0.01s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (Primarily
+  a governance/scaffolding repository rather than an empirical study or full software
+  system.) without extrapolating unverified empirical claims.'
+manuscript_status: Research Concept
+journal_target: Zenodo Technical Report / SocArXiv
+doi: 10.5281/zenodo.24419997
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/jpais-opai
+dataset_url: null
+last_verified: '2026-12-03'

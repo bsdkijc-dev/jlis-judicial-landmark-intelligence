@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2023,GitHub API
+Primary Language,Python,GitHub API
+License,CC-BY-4.0,GitHub API
+Total Files,40,Local Clone Audit
+Python Modules (.py),1,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),20,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,0,Local Clone Audit
+Sandbox Pytest Result,No automated pytest suite is present in the repository.,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24420001,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13384135,CITATION.cff

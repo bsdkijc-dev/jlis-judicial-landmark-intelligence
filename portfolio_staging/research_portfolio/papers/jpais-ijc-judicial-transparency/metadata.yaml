@@ -1,0 +1,31 @@
+paper_id: jpais-ijc-jt-003
+repository_name: jpais-ijc-judicial-transparency
+repository_url: https://github.com/bsdkijc-dev/jpais-ijc-judicial-transparency
+title: 'JPAIS-IJC Judicial Transparency (Module 09): Automated Ingestion, SQLite Persistence,
+  and Validation for Court Open Data'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Software Paper
+keywords:
+- Software Paper
+- Indonesian Judiciary
+- Judicial Open Data
+abstract: 'This software paper examines Court transparency disclosures are often fragmented
+  and lack automated schema validation and reproducible persistence. Grounded directly
+  in the `jpais-ijc-judicial-transparency` repository (93 files; primary language:
+  Python), we address the research question: How can Module 09 of JPAIS-IJC ensure
+  reproducible ingestion, SQL-backed storage, and automated validation of judicial
+  transparency records? The implemented artifact comprises 38 Python modules, 0 JavaScript/Apps
+  Script files, 0 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: 54 passed in 0.60s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (Missing
+  CITATION.cff and LICENSE; currently scoped to MVP validation without live production
+  court API feeds.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: SoftwareX (Elsevier) / Government Information Quarterly
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/jpais-ijc-judicial-transparency
+dataset_url: null
+last_verified: '2026-12-03'

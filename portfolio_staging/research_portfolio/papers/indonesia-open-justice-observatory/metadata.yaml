@@ -1,0 +1,34 @@
+paper_id: iojo-014
+repository_name: indonesia-open-justice-observatory
+repository_url: https://github.com/bsdkijc-dev/indonesia-open-justice-observatory
+title: 'Indonesia Open Justice Observatory (IOJO): A Zero-Imputation Empirical Pipeline
+  for Judicial Transparency Indicators'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Methods Paper
+keywords:
+- data-quality
+- duckdb
+- indonesia
+- judicial-transparency
+- open-justice
+- python
+abstract: 'This methods paper examines Judicial transparency indices often mask missing
+  institutional disclosures through silent imputation or zero-filling. Grounded directly
+  in the `indonesia-open-justice-observatory` repository (99 files; primary language:
+  Python), we address the research question: How can a zero-imputation data pipeline
+  transform public Indonesian judicial records into auditable transparency indicators?
+  The implemented artifact comprises 20 Python modules, 0 JavaScript/Apps Script files,
+  18 structured CSV datasets, and 10 Jupyter notebooks. Technical verification in
+  a clean sandbox environment recorded: 5 passed, 1 warning in 0.45s We document the
+  implemented architecture, data provenance, verified outputs, and explicit limitations
+  (License flagged as NOASSERTION on GitHub; Landmark Decisions coverage is at pilot
+  stage.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: MethodsX (Elsevier) / Data & Policy (Cambridge)
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/indonesia-open-justice-observatory
+dataset_url: https://doi.org/10.34740/kaggle/ds/13596524
+last_verified: '2026-12-03'

@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,59,Local Clone Audit
+Python Modules (.py),3,Local Clone Audit
+JS/Apps Script (.js/.gs),1,Local Clone Audit
+CSV Datasets (.csv),18,Local Clone Audit
+Jupyter Notebooks (.ipynb),5,Local Clone Audit
+Test Files,1,Local Clone Audit
+Sandbox Pytest Result,9 passed in 0.03s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/dsv/22656573; 10.34740/kaggle/dsv/22656584; 10.34740/kaggle/dsv/22656594; 10.34740/kaggle/dsv/22656604; 10.34740/kaggle/dsv/22656613,CITATION.cff

@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory,GitHub API
+Primary Language,Python,GitHub API
+License,NOASSERTION,GitHub API
+Total Files,96,Local Clone Audit
+Python Modules (.py),9,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),1,Local Clone Audit
+Jupyter Notebooks (.ipynb),4,Local Clone Audit
+Test Files,2,Local Clone Audit
+Sandbox Pytest Result,6 passed in 0.15s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/dsv/22662368,CITATION.cff

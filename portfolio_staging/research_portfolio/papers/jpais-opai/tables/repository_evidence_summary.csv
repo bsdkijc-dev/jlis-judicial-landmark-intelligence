@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/jpais-opai,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,46,Local Clone Audit
+Python Modules (.py),2,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),1,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,1,Local Clone Audit
+Sandbox Pytest Result,2 passed in 0.01s,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24419997,CITATION.cff
+Verified Kaggle DOIs,None,CITATION.cff

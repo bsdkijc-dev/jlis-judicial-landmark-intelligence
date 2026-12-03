@@ -1,0 +1,34 @@
+paper_id: jrco-019
+repository_name: justice-for-rural-communities-observatory
+repository_url: https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory
+title: 'Modeling Geographic, Economic, and Institutional Barriers to Justice in Rural
+  Indonesia: The JRC Observatory Framework'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Methods Paper
+keywords:
+- access-to-justice
+- agrarian-law
+- indonesia
+- json-schema
+- python
+- research
+abstract: 'This methods paper examines Rural households, farmers, and fishers face
+  compounded geographic, financial, and digital barriers to formal courts. Grounded
+  directly in the `justice-for-rural-communities-observatory` repository (96 files;
+  primary language: Python), we address the research question: How can geographic,
+  economic, digital, and institutional justice barriers for rural communities be systematically
+  modeled and tested? The implemented artifact comprises 9 Python modules, 0 JavaScript/Apps
+  Script files, 1 structured CSV datasets, and 4 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: 6 passed in 0.15s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (Version
+  0.1.0 early-stage observatory; license recorded as NOASSERTION.) without extrapolating
+  unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Journal of Rural Studies / Windsor Yearbook of Access to Justice
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory
+dataset_url: https://doi.org/10.34740/kaggle/dsv/22662368
+last_verified: '2026-12-03'

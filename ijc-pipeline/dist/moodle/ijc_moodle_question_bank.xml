@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 1 — BHT KNOWLEDGE/Pidana Khusus / Cybercrime/IJC-BHT-001</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-BHT-001 [001] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pembuktian Integritas File Melalui Cryptographic Hash SHA-256</strong> (MODE 1 — BHT KNOWLEDGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-BHT-001.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Message digest 256-bit untuk memvalidasi konsistensi data bit-per-bit sejak baseline akuisisi (NIST FIPS 180-4 / Bab 4-5).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-BHT-001 [002] APPLY [HARD] LEGAL_RULE - IJC-CLM-0001</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Nilai Cryptographic Hash SHA-256 membuktikan konsistensi bit stream, bukan kebenaran isi file."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0001 terdaftar dengan tipe LEGAL_RULE (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai LEGAL_RULE (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-BHT-001 [003] APPLY [HARD] FACT - IJC-CLM-0002</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Forensic duplicate SSD procurement terjaga utuh tanpa modifikasi stempel waktu sistem."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0002 terdaftar dengan tipe FACT (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai FACT (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-BHT-001 [004] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pembuktian Integritas File Melalui Cryptographic Hash SHA-256</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 2 — TRIAL KNOWLEDGE/Pidana Khusus / Cybercrime/IJC-TRL-002</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-TRL-002 [005] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pemeriksaan Modus Voice Cloning & Impersonasi Transfer Dana</strong> (MODE 2 — TRIAL KNOWLEDGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-TRL-002.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Sintesis suara tiruan menggunakan model generatif untuk memanipulasi kepercayaan otoritas finansial (Bab 2 &amp; 6).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-TRL-002 [006] APPLY [HARD] JUDICIAL_FINDING - IJC-CLM-0003</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Instruksi transfer dana via telepon menggunakan representasi suara yang meniru direktur perusahaan."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0003 terdaftar dengan tipe JUDICIAL_FINDING (NEEDS REVIEW).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai JUDICIAL_FINDING (NEEDS REVIEW) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-TRL-002 [007] APPLY [HARD] FACT - IJC-CLM-0004</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Panggilan vishing berasal dari nomor yang menggunakan teknik caller ID spoofing."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0004 terdaftar dengan tipe FACT (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai FACT (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-TRL-002 [008] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pemeriksaan Modus Voice Cloning & Impersonasi Transfer Dana</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 3 — CASSATION TRIAGE/Pidana Khusus / Hukum Acara/IJC-CAS-003</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-CAS-003 [009] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pemilahan Kasasi: Keabsahan Akuisisi Bukti Elektronik vs Penilaian Fakta</strong> (MODE 3 — CASSATION TRIAGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-CAS-003.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Pengujian hukum Pasal 5-6 UU ITE &amp; Pasal 235-242 KUHAP baru: pembedaan syarat keabsahan bukti elektronik dari fakta.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-CAS-003 [010] APPLY [HARD] LEGAL_RULE - IJC-CLM-0005</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Akuisisi bukti elektronik tanpa izin penggeledahan atau berita acara melanggar Pasal 235 KUHAP 2025."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0005 terdaftar dengan tipe LEGAL_RULE (NEEDS REVIEW).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai LEGAL_RULE (NEEDS REVIEW) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-CAS-003 [011] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pemilahan Kasasi: Keabsahan Akuisisi Bukti Elektronik vs Penilaian Fakta</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 4 — JUDICIAL LEARNING/Yudisial Siber &amp; Hukum Pembuktian/IJC-LRN-004</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-LRN-004 [012] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Modul Pengujian Deepfake di Persidangan: 7 Pertanyaan Dasar Hakim</strong> (MODE 4 — JUDICIAL LEARNING), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-LRN-004.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Kerangka uji komprehensif hakim terhadap alat bukti sintetis: Sumber, Perolehan, Sistem, Integritas, Reprodusibilitas, Koroborasi, Limitasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-LRN-004 [013] APPLY [HARD] RATIO - IJC-CLM-0006</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Deepfake detector score 0,94 tidak boleh dijadikan alat bukti tunggal penetapan kesalahan pidana."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0006 terdaftar dengan tipe RATIO (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai RATIO (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-LRN-004 [014] APPLY [HARD] HOLDING - IJC-CLM-0007</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Alibi fisik direktur dibuktikan secara independen oleh rekaman CCTV ruang rapat yang autentik."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0007 terdaftar dengan tipe HOLDING (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai HOLDING (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-LRN-004 [015] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Modul Pengujian Deepfake di Persidangan: 7 Pertanyaan Dasar Hakim</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 1 — BHT KNOWLEDGE/Pidana Khusus / Forensik Digital/IJC-BHT-005</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-BHT-005 [016] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Standar Pemisahan Raw Evidence dan Derived Evidence dalam Forensik</strong> (MODE 1 — BHT KNOWLEDGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-BHT-005.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Prinsip pemisahan permanen antara bukti asli (raw) dan hasil olahan (normalized, transkrip, enhancement, AI-analyzed) untuk auditability.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-BHT-005 [017] APPLY [HARD] PROCEDURAL_RULE - IJC-CLM-0008</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Hasil transkripsi otomatis AI merupakan derived evidence yang wajib dapat dilacak ke rekaman audio raw."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0008 terdaftar dengan tipe PROCEDURAL_RULE (PASS).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai PROCEDURAL_RULE (PASS) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-BHT-005 [018] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Standar Pemisahan Raw Evidence dan Derived Evidence dalam Forensik</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 2 — TRIAL KNOWLEDGE/Pidana Khusus / Cybercrime/IJC-TRL-006</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-TRL-006 [019] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Korelasi Multi-Artefak Phishing-to-Account Takeover</strong> (MODE 2 — TRIAL KNOWLEDGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-TRL-006.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Pengambilalihan kendali akun melalui pencurian session cookie atau relay OTP tanpa modifikasi password akun asal (Bab 3).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-TRL-006 [020] APPLY [HARD] FACT - IJC-CLM-0009</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Skenario Kasus Persidangan (PIDANA):</strong></p><p>Penggugat mengajukan klaim: <blockquote>"Tangkapan layar WhatsApp tidak menjamin keutuhan riwayat obrolan tanpa database msgstore.db native."</blockquote>Bagaimanakah majelis hakim harus menilai klaim ini?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Klaim IJC-CLM-0009 terdaftar dengan tipe FACT (NEEDS REVIEW).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Klaim dikategorikan sebagai FACT (NEEDS REVIEW) dan harus diuji berdasarkan verifikasi artefak bukti terkait.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dianggap sebagai fakta mutlak tanpa korelasi alat bukti elektronik.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim otomatis gugur karena peradilan melarang analisis forensik komputasi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Klaim dialihkan menjadi wewenang panitera tanpa penetapan hakim.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-TRL-006 [021] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Korelasi Multi-Artefak Phishing-to-Account Takeover</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 3 — CASSATION TRIAGE/Pidana Khusus / Pembuktian Ilmiah/IJC-CAS-007</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-CAS-007 [022] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pemilahan Kasasi: Penilaian Kualifikasi Ahli AI & Reprodusibilitas Metodologi</strong> (MODE 3 — CASSATION TRIAGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-CAS-007.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Kewajiban hakim sebagai gatekeeper menguji reprodusibilitas model AI, versi build, dataset kalibrasi, serta batasan error rate.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-CAS-007 [023] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pemilahan Kasasi: Penilaian Kualifikasi Ahli AI & Reprodusibilitas Metodologi</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 4 — JUDICIAL LEARNING/Etika Yudisial &amp; Privasi Data/IJC-LRN-008</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-LRN-008 [024] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pedoman Penghentian Investigasi (Professional Stopping Rule) & Privasi Data</strong> (MODE 4 — JUDICIAL LEARNING), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-LRN-008.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Kewajiban menghentikan eksploitasi data digital ketika target melampaui surat tugas, menemukan data anak, atau melanggar UU PDP No. 27/2022.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-LRN-008 [025] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pedoman Penghentian Investigasi (Professional Stopping Rule) & Privasi Data</em> dalam kamar PIDANA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 3 — CASSATION TRIAGE/Perdata Khusus / Bankruptcy/IJC-CAS-009</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-CAS-009 [026] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pemilahan Kasasi: Penerapan Syarat Formil PKPU vs Penilaian Insolvensi Debitur</strong> (MODE 3 — CASSATION TRIAGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-CAS-009.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Pengujian judex juris terhadap pemenuhan syarat sederhana Pasal 8 ayat (4) UU 37/2004 vs pembuktian fakta utang.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-CAS-009 [027] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pemilahan Kasasi: Penerapan Syarat Formil PKPU vs Penilaian Insolvensi Debitur</em> dalam kamar PERDATA. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+  <question type="category">
+    <category><text>$course$/JPAIS/MODE 3 — CASSATION TRIAGE/Administrative Disputes / Algorithmic Governance/IJC-CAS-010</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>[JPAIS] IJC-CAS-010 [028] UNDERSTAND [MEDIUM] Definisi &amp; Batas Epistemik</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Dalam kerangka <strong>Pemilahan Kasasi: Keabsahan Keputusan Pejabat Tata Usaha Negara Berbasis Algoritma</strong> (MODE 3 — CASSATION TRIAGE), manakah definisi atau batasan pembuktian yang tepat?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Rationale:</strong> Berdasarkan definisi resmi IJC-CAS-010.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Uji legalitas penerbitan KTUN otomatis melalui sistem AI terhadap asas kecermatan dan motivasi (AUPB).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Asas pembuktian bebas tanpa verifikasi rantai kustodi.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Otomatisasi putusan yudisial tanpa pengujian materiil.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Penyamaan nilai derived evidence dengan raw bitstream.</p>]]></text></answer>
+  </question>
+  <question type="essay">
+    <name><text>[JPAIS] IJC-CAS-010 [029] CREATE [EXPERT] Analisis Kebijakan Peradilan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Analisis penerapan standar <em>Pemilahan Kasasi: Keabsahan Keputusan Pejabat Tata Usaha Negara Berbasis Algoritma</em> dalam kamar TUN. Jelaskan pemisahan antara Proven Fact, Supported Inference, dan Unknown.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Rubrik: (1) Pemisahan fakta vs inferensi (30%), (2) Integritas bukti & rantai kustodi (35%), (3) Ratio decidendi (35%).</p>]]></text></generalfeedback>
+    <defaultgrade>5</defaultgrade><responseformat>editor</responseformat>
+  </question>
+</quiz>

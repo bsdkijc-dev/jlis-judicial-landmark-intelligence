@@ -1,0 +1,11 @@
+= IJC Knowledge Objects =
+* [[IJC:IJC-BHT-001|IJC-BHT-001]] – Pembuktian Integritas File Melalui Cryptographic Hash SHA-256 (PASS)
+* [[IJC:IJC-TRL-002|IJC-TRL-002]] – Pemeriksaan Modus Voice Cloning & Impersonasi Transfer Dana (NEEDS REVIEW)
+* [[IJC:IJC-CAS-003|IJC-CAS-003]] – Pemilahan Kasasi: Keabsahan Akuisisi Bukti Elektronik vs Penilaian Fakta (NEEDS REVIEW)
+* [[IJC:IJC-LRN-004|IJC-LRN-004]] – Modul Pengujian Deepfake di Persidangan: 7 Pertanyaan Dasar Hakim (PASS)
+* [[IJC:IJC-BHT-005|IJC-BHT-005]] – Standar Pemisahan Raw Evidence dan Derived Evidence dalam Forensik (PASS)
+* [[IJC:IJC-TRL-006|IJC-TRL-006]] – Korelasi Multi-Artefak Phishing-to-Account Takeover (NEEDS REVIEW)
+* [[IJC:IJC-CAS-007|IJC-CAS-007]] – Pemilahan Kasasi: Penilaian Kualifikasi Ahli AI & Reprodusibilitas Metodologi (NEEDS REVIEW)
+* [[IJC:IJC-LRN-008|IJC-LRN-008]] – Pedoman Penghentian Investigasi (Professional Stopping Rule) & Privasi Data (PASS)
+* [[IJC:IJC-CAS-009|IJC-CAS-009]] – Pemilahan Kasasi: Penerapan Syarat Formil PKPU vs Penilaian Insolvensi Debitur (PASS)
+* [[IJC:IJC-CAS-010|IJC-CAS-010]] – Pemilahan Kasasi: Keabsahan Keputusan Pejabat Tata Usaha Negara Berbasis Algoritma (NEEDS REVIEW)

@@ -1,0 +1,35 @@
+paper_id: ijc-pipeline-006
+repository_name: ijc-pipeline
+repository_url: https://github.com/bsdkijc-dev/ijc-pipeline
+title: An Automated Four-Mode Knowledge Engineering Pipeline for Judicial Education,
+  Open Data, and Semantic Graphs
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Methods Paper
+keywords:
+- etl-pipeline
+- judicial-education
+- kaggle
+- knowledge-graph
+- mediawiki
+- moodle
+abstract: 'This methods paper examines Judicial education materials in spreadsheets
+  remain siloed from open data repositories, wikis, LMS platforms, and knowledge graphs.
+  Grounded directly in the `ijc-pipeline` repository (17 files; primary language:
+  Python), we address the research question: How can a four-mode Python ETL pipeline
+  transform structured judicial workbooks into synchronized multi-target knowledge
+  artifacts with hash integrity? The implemented artifact comprises 7 Python modules,
+  0 JavaScript/Apps Script files, 0 structured CSV datasets, and 0 Jupyter notebooks.
+  Technical verification in a clean sandbox environment recorded: No automated pytest
+  suite is present in the repository. We document the implemented architecture, data
+  provenance, verified outputs, and explicit limitations (No automated pytest suite
+  included in repository; relies on external Neo4j/Qdrant/MediaWiki instances for
+  downstream target verification.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: MethodsX (Elsevier) / Semantic Web Journal
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/ijc-pipeline
+dataset_url: https://doi.org/10.34740/kaggle/ds/12475591
+last_verified: '2026-12-03'

@@ -1,0 +1,35 @@
+paper_id: iljo-017
+repository_name: indonesia-labour-justice-observatory
+repository_url: https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory
+title: 'Indonesia Labour Justice Observatory (ILJO): Reproducible Analytical Pipeline
+  and Synthetic Pilot Benchmark for Industrial Relations Court Research'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Methods Paper
+keywords:
+- access-to-justice
+- data-validation
+- empirical-legal-studies
+- indonesia
+- industrial-relations
+- jupyter-notebook
+abstract: 'This methods paper examines Empirical research on Indonesian Industrial
+  Relations Court (PHI) decisions faces automated scraping blocks (HTTP 403 WAF).
+  Grounded directly in the `indonesia-labour-justice-observatory` repository (58 files;
+  primary language: Python), we address the research question: How can an analytical
+  pipeline for Industrial Relations Court (PHI) access-to-justice metrics be developed
+  and validated under source access constraints? The implemented artifact comprises
+  17 Python modules, 0 JavaScript/Apps Script files, 3 structured CSV datasets, and
+  6 Jupyter notebooks. Technical verification in a clean sandbox environment recorded:
+  5 passed in 1.01s We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Currently operates on synthetic pilot data only
+  due to HTTP 403 WAF on putusan3.mahkamahagung.go.id; no real PHI empirical findings
+  yet.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: MethodsX (Elsevier) / Asian Journal of Law and Society
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory
+dataset_url: https://doi.org/10.34740/kaggle/ds/13594780
+last_verified: '2026-12-03'

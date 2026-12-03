@@ -1,0 +1,46 @@
+= Korelasi Multi-Artefak Phishing-to-Account Takeover =
+{| class="wikitable"
+|-
+! ID
+| IJC-TRL-006
+|-
+! Mode
+| MODE 2 — TRIAL KNOWLEDGE
+|-
+! Chamber / Domain
+| PIDANA / Pidana Khusus / Cybercrime
+|-
+! Reference
+| Perkara No. 204/Pid.Sus/2026
+|-
+! Confidentiality
+| RESTRICTED
+|-
+! Review status
+| NEEDS REVIEW
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Pengambilalihan kendali akun melalui pencurian session cookie atau relay OTP tanpa modifikasi password akun asal (Bab 3).
+
+== Established ==
+Sesi web login baru aktif dari IP eksternal 4 menit setelah tautan phishing dibuka korban.
+
+== Supported inference ==
+Pencurian session cookie melewati proteksi MFA.
+
+== Unknown / not established ==
+Identitas fisik individu pengendali IP exit proxy.
+
+== Atomic claims ==
+* '''IJC-CLM-0009''' (FACT, NEEDS REVIEW): Tangkapan layar WhatsApp tidak menjamin keutuhan riwayat obrolan tanpa database msgstore.db native.
+** IJC-EVD-008 [COPY, NEEDS REVIEW]: Tangkapan Layar Pesan Chat WhatsApp Instruksi Transfer (PNG)
+
+== Related questions ==
+* IJC-Q-0007: Apakah tangkapan layar percakapan WhatsApp berdiri sendiri memenuhi syarat Pasal 6 UU ITE?
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_2_TRIAL_KNOWLEDGE]]

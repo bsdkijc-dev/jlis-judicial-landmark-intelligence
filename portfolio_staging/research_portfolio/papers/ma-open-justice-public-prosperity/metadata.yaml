@@ -1,0 +1,34 @@
+paper_id: ma-ojpp-021
+repository_name: ma-open-justice-public-prosperity
+repository_url: https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity
+title: An Interoperable Provenance and Metadata Integration Framework for Indonesian
+  Access-to-Justice Observatories
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Methods Paper
+keywords:
+- access-to-justice
+- data-interoperability
+- duckdb
+- judicial-research
+- jupyter-notebook
+- metadata-standards
+abstract: 'This methods paper examines Independent access-to-justice observatories
+  risk schema fragmentation and duplicated provenance tracking. Grounded directly
+  in the `ma-open-justice-public-prosperity` repository (79 files; primary language:
+  Jupyter Notebook), we address the research question: How can shared metadata schemas
+  (D01-D16) and provenance registries unify six independent access-to-justice observatories?
+  The implemented artifact comprises 2 Python modules, 0 JavaScript/Apps Script files,
+  11 structured CSV datasets, and 8 Jupyter notebooks. Technical verification in a
+  clean sandbox environment recorded: 9 passed in 0.28s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (License
+  recorded as NOASSERTION; integration relies on upstream observatory data stability.)
+  without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Data & Policy (Cambridge) / MethodsX (Elsevier)
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity
+dataset_url: https://doi.org/10.34740/kaggle/ds/13599933
+last_verified: '2026-12-03'

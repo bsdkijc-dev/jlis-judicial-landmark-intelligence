@@ -1,0 +1,36 @@
+paper_id: jpais-001
+repository_name: JPAIS
+repository_url: https://github.com/bsdkijc-dev/JPAIS
+title: 'JPAIS: A Neuro-Symbolic Architecture for Auditable Judicial Policy Analysis
+  Using Structured Retrieval-Augmented Generation'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Software Paper
+keywords:
+- docker
+- fastapi
+- judicial-analytics
+- legal-ai
+- neo4j
+- neuro-symbolic-ai
+abstract: 'This software paper examines Generative LLMs frequently hallucinate statutory
+  citations and lack auditability in judicial policy analysis. Grounded directly in
+  the `JPAIS` repository (287 files; primary language: Python), we address the research
+  question: How can Neo4j statutory knowledge graphs, Qdrant vector search, and local
+  Ollama inference be integrated into an auditable RAG architecture for judicial policy
+  analysis? The implemented artifact comprises 80 Python modules, 0 JavaScript/Apps
+  Script files, 76 structured CSV datasets, and 3 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: 5 errors in 1.31s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (5 pytest
+  collection errors in sandbox due to optional external service/package dependencies;
+  requires live Neo4j/Qdrant/Ollama instances for end-to-end inference benchmarks.)
+  without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Journal of Open Source Software (JOSS) / Artificial Intelligence and
+  Law (Springer)
+doi: 10.5281/zenodo.24420147
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/JPAIS
+dataset_url: https://doi.org/10.34740/kaggle/ds/13052358
+last_verified: '2026-12-03'

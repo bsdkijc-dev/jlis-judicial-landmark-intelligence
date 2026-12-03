@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/justice-for-umkm-observatory,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,100,Local Clone Audit
+Python Modules (.py),16,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),15,Local Clone Audit
+Jupyter Notebooks (.ipynb),12,Local Clone Audit
+Test Files,1,Local Clone Audit
+Sandbox Pytest Result,9 passed in 1.84s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13596972,CITATION.cff

@@ -1,0 +1,41 @@
+= Pemilahan Kasasi: Penerapan Syarat Formil PKPU vs Penilaian Insolvensi Debitur =
+{| class="wikitable"
+|-
+! ID
+| IJC-CAS-009
+|-
+! Mode
+| MODE 3 — CASSATION TRIAGE
+|-
+! Chamber / Domain
+| PERDATA / Perdata Khusus / Bankruptcy
+|-
+! Reference
+| Berkas Kasasi No. 315 K/Pdt.Sus-Pailit/2026
+|-
+! Confidentiality
+| INTERNAL
+|-
+! Review status
+| PASS
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Pengujian judex juris terhadap pemenuhan syarat sederhana Pasal 8 ayat (4) UU 37/2004 vs pembuktian fakta utang.
+
+== Established ==
+Debitur terbukti memiliki 2 kreditur dan 1 utang telah jatuh tempo dan dapat ditagih.
+
+== Supported inference ==
+Judex facti telah menerapkan hukum pembuktian secara benar tanpa melampaui kewenangan.
+
+== Unknown / not established ==
+Nilai valuasi aset likuid debitur saat permohonan PKPU didaftarkan.
+
+== Atomic claims ==
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_3_CASSATION_TRIAGE]]

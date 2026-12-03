@@ -1,0 +1,34 @@
+paper_id: jdcl-025
+repository_name: jdcl
+repository_url: https://github.com/bsdkijc-dev/jdcl
+title: 'JDCL: A Reproducible, Zero-Cost Benchmark and Fairness Evaluation Lab for
+  the Justice for the Last Mile Challenge 2027'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Software Paper
+keywords:
+- access-to-justice
+- benchmark
+- fairness
+- github-actions
+- open-source-competition
+- python
+abstract: 'This software paper examines Legal AI benchmarks often require costly cloud
+  GPUs and lack built-in fairness checks for underserved populations. Grounded directly
+  in the `jdcl` repository (111 files; primary language: Python), we address the research
+  question: How can a deterministic, zero-cost Python competition lab evaluate accuracy
+  and fairness across Challenges 01-03? The implemented artifact comprises 45 Python
+  modules, 0 JavaScript/Apps Script files, 6 structured CSV datasets, and 9 Jupyter
+  notebooks. Technical verification in a clean sandbox environment recorded: ==============================
+  17 passed in 0.69s ============================== We document the implemented architecture,
+  data provenance, verified outputs, and explicit limitations (Missing LICENSE file
+  on GitHub; benchmarks use deterministic synthetic datasets rather than live court
+  records.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Journal of Open Source Software (JOSS) / ACM JCSS
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/jdcl
+dataset_url: https://doi.org/10.34740/kaggle/ds/13626072
+last_verified: '2026-12-03'

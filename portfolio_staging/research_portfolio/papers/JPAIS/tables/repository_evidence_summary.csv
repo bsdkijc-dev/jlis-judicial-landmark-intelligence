@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/JPAIS,GitHub API
+Primary Language,Python,GitHub API
+License,CC-BY-4.0,GitHub API
+Total Files,287,Local Clone Audit
+Python Modules (.py),80,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),76,Local Clone Audit
+Jupyter Notebooks (.ipynb),3,Local Clone Audit
+Test Files,9,Local Clone Audit
+Sandbox Pytest Result,5 errors in 1.31s,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24420147,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13052358,CITATION.cff

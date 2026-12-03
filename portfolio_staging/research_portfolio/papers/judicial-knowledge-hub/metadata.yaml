@@ -1,0 +1,34 @@
+paper_id: jkh-026
+repository_name: judicial-knowledge-hub
+repository_url: https://github.com/bsdkijc-dev/judicial-knowledge-hub
+title: 'Judicial Knowledge Hub: A Structured 2,004-Article Bilingual Corpus on Indonesian
+  Law, Judicial Education, and Court AI Governance'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Data Paper
+keywords:
+- ai-governance
+- cc-by-sa
+- indonesian-law
+- judicial-knowledge
+- mediawiki-export
+- open-knowledge
+abstract: 'This data paper examines Institutional judicial training knowledge is fragmented
+  across internal wikis and non-portable formats. Grounded directly in the `judicial-knowledge-hub`
+  repository (4029 files; primary language: Python), we address the research question:
+  How can a 2,004-article judicial knowledge wiki be structured into dual Markdown/HTML
+  and JSONL exports for downstream NLP and education? The implemented artifact comprises
+  5 Python modules, 0 JavaScript/Apps Script files, 0 structured CSV datasets, and
+  0 Jupyter notebooks. Technical verification in a clean sandbox environment recorded:
+  No automated pytest suite is present in the repository. We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (Corpus
+  reflects static snapshot as of 2026-11; requires ongoing editorial curation for
+  statutory amendments.) without extrapolating unverified empirical claims.'
+manuscript_status: Draft Manuscript
+journal_target: Data in Brief (Elsevier) / Language Resources and Evaluation
+doi: 10.5281/zenodo.24419995
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/judicial-knowledge-hub
+dataset_url: https://doi.org/10.34740/kaggle/ds/13530737
+last_verified: '2026-12-03'

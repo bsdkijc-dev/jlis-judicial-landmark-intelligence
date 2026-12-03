@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,245,Local Clone Audit
+Python Modules (.py),38,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),47,Local Clone Audit
+Jupyter Notebooks (.ipynb),10,Local Clone Audit
+Test Files,16,Local Clone Audit
+Sandbox Pytest Result,"1 failed, 20 passed in 8.76s",Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13686570,CITATION.cff

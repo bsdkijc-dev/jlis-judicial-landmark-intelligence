@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,115,Local Clone Audit
+Python Modules (.py),14,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),47,Local Clone Audit
+Jupyter Notebooks (.ipynb),6,Local Clone Audit
+Test Files,1,Local Clone Audit
+Sandbox Pytest Result,3 passed in 0.02s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13629285; 10.34740/kaggle/ds/13629290; 10.34740/kaggle/ds/13629292; 10.34740/kaggle/ds/13629293; 10.34740/kaggle/ds/13629297; 10.34740/kaggle/ds/13629300; 10.34740/kaggle/ds/13629305,CITATION.cff

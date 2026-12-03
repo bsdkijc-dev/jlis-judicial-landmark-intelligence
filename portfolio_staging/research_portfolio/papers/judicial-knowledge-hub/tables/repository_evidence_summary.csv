@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/judicial-knowledge-hub,GitHub API
+Primary Language,Python,GitHub API
+License,CC-BY-SA-4.0,GitHub API
+Total Files,4029,Local Clone Audit
+Python Modules (.py),5,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),0,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,0,Local Clone Audit
+Sandbox Pytest Result,No automated pytest suite is present in the repository.,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24419995,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/ds/13530737,CITATION.cff

@@ -1,0 +1,34 @@
+paper_id: jnpdi-016
+repository_name: indonesia-judiciary-national-prosperity
+repository_url: https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity
+title: 'Judiciary and National Prosperity Data Initiative (JNPDI): A 50-Indicator
+  Governance Dataset with Twelve-Point Automated Validation'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Data Paper
+keywords:
+- data-governance
+- economic-justice
+- github-pages
+- indicators
+- indonesia
+- judicial-performance
+abstract: 'This data paper examines Empirical links between judicial performance and
+  national economic prosperity are hindered by unvalidated, fragmented indicators.
+  Grounded directly in the `indonesia-judiciary-national-prosperity` repository (59
+  files; primary language: Python), we address the research question: How can 50 judiciary-prosperity
+  indicators be governed and validated via a twelve-point automated quality gate?
+  The implemented artifact comprises 3 Python modules, 1 JavaScript/Apps Script files,
+  18 structured CSV datasets, and 5 Jupyter notebooks. Technical verification in a
+  clean sandbox environment recorded: 9 passed in 0.03s We document the implemented
+  architecture, data provenance, verified outputs, and explicit limitations (Observational
+  indicator framework; causal econometric inference requires longitudinal panel expansion.)
+  without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Data in Brief (Elsevier) / Law and Development Review
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity
+dataset_url: https://doi.org/10.34740/kaggle/dsv/22656573
+last_verified: '2026-12-03'

@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/judiciary-policy-briefs,GitHub API
+Primary Language,Python,GitHub API
+License,None,GitHub API
+Total Files,121,Local Clone Audit
+Python Modules (.py),6,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),23,Local Clone Audit
+Jupyter Notebooks (.ipynb),5,Local Clone Audit
+Test Files,0,Local Clone Audit
+Sandbox Pytest Result,No automated pytest suite is present in the repository.,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,None,CITATION.cff

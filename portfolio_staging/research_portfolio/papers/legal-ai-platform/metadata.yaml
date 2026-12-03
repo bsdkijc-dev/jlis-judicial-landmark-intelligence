@@ -1,0 +1,35 @@
+paper_id: legal-ai-platform-004
+repository_name: legal-ai-platform
+repository_url: https://github.com/bsdkijc-dev/legal-ai-platform
+title: An Open and Containerized Deployment Blueprint for Legal AI Services with Redis
+  State Management
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Technical Report / Research Note
+keywords:
+- api-backend
+- deployment
+- docker
+- docker-compose
+- legal-ai
+- redis
+abstract: 'This technical report / research note examines Deploying legal AI APIs
+  requires reproducible container orchestration and isolated state/secret management.
+  Grounded directly in the `legal-ai-platform` repository (30 files; primary language:
+  Configuration/Documentation), we address the research question: What containerized
+  service topology and state management configuration supports reproducible deployment
+  of legal AI APIs? The implemented artifact comprises 0 Python modules, 0 JavaScript/Apps
+  Script files, 4 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: No automated pytest suite is present in
+  the repository. We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Contains deployment configuration and logs but
+  0 application source files; insufficient standalone empirical evaluation for a full
+  journal paper.) without extrapolating unverified empirical claims.'
+manuscript_status: Research Concept
+journal_target: arXiv cs.SE / Zenodo Technical Report
+doi: 10.5281/zenodo.24420017
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/legal-ai-platform
+dataset_url: null
+last_verified: '2026-12-03'

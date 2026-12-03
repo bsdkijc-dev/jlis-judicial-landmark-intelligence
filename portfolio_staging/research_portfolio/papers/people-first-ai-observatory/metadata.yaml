@@ -1,0 +1,32 @@
+paper_id: pfao-024
+repository_name: people-first-ai-observatory
+repository_url: https://github.com/bsdkijc-dev/people-first-ai-observatory
+title: 'PEOPLE FIRST AI: Sub-Provincial Food Poverty and District Minimum Wage (UMK)
+  Economic Justice Observatory Across 514 Indonesian Regions'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Empirical Research Paper
+keywords:
+- Empirical Research Paper
+- Indonesian Judiciary
+- Judicial Open Data
+abstract: 'This empirical research paper examines National poverty and wage statistics
+  obscure sub-provincial disparities across Indonesia''s 514 districts/municipalities.
+  Grounded directly in the `people-first-ai-observatory` repository (35 files; primary
+  language: HTML), we address the research question: What sub-provincial disparities
+  emerge when 514 Kabupaten/Kota food poverty and 2026 district minimum wage (UMK)
+  datasets are integrated? The implemented artifact comprises 2 Python modules, 0
+  JavaScript/Apps Script files, 16 structured CSV datasets, and 0 Jupyter notebooks.
+  Technical verification in a clean sandbox environment recorded: 5 passed in 0.01s
+  We document the implemented architecture, data provenance, verified outputs, and
+  explicit limitations (Missing CITATION.cff and formal OSI license (NOASSERTION);
+  relies on official regional statistical releases.) without extrapolating unverified
+  empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: World Development / Bulletin of Indonesian Economic Studies
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/people-first-ai-observatory
+dataset_url: null
+last_verified: '2026-12-03'

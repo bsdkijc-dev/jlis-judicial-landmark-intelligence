@@ -1,0 +1,48 @@
+= Pembuktian Integritas File Melalui Cryptographic Hash SHA-256 =
+{| class="wikitable"
+|-
+! ID
+| IJC-BHT-001
+|-
+! Mode
+| MODE 1 — BHT KNOWLEDGE
+|-
+! Chamber / Domain
+| PIDANA / Pidana Khusus / Cybercrime
+|-
+! Reference
+| Putusan No. 45/Pid.Sus/2026/PN.Jkt.Pst (BHT)
+|-
+! Confidentiality
+| PUBLIC
+|-
+! Review status
+| PASS
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Message digest 256-bit untuk memvalidasi konsistensi data bit-per-bit sejak baseline akuisisi (NIST FIPS 180-4 / Bab 4-5).
+
+== Established ==
+Integritas bit data tidak berubah sejak baseline hash dicatat.
+
+== Supported inference ==
+Forensic image identik dengan bitstream saat akuisisi.
+
+== Unknown / not established ==
+Kebenaran isi file, motif pelaku, atau legalitas cara perolehan.
+
+== Atomic claims ==
+* '''IJC-CLM-0001''' (LEGAL_RULE, PASS): Nilai Cryptographic Hash SHA-256 membuktikan konsistensi bit stream, bukan kebenaran isi file.
+** IJC-EVD-001 [RAW, PASS]: Physical Bitstream Clone SSD Workstation Procurement
+* '''IJC-CLM-0002''' (FACT, PASS): Forensic duplicate SSD procurement terjaga utuh tanpa modifikasi stempel waktu sistem.
+** IJC-EVD-001 [RAW, PASS]: Physical Bitstream Clone SSD Workstation Procurement
+
+== Related questions ==
+* IJC-Q-0001: Apakah nilai hash SHA-256 yang identik otomatis membuktikan kebenaran isi dokumen atau pembuatnya?
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_1_BHT_KNOWLEDGE]]

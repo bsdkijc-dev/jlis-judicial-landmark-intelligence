@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series,GitHub API
+Primary Language,HTML,GitHub API
+License,NOASSERTION,GitHub API
+Total Files,39,Local Clone Audit
+Python Modules (.py),0,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),1,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,0,Local Clone Audit
+Sandbox Pytest Result,No automated pytest suite is present in the repository.,Live Sandbox Execution
+Verified Zenodo DOIs,10.5281/zenodo.24419950,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/dsv/22556315,CITATION.cff

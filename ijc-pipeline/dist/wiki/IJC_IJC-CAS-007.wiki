@@ -1,0 +1,41 @@
+= Pemilahan Kasasi: Penilaian Kualifikasi Ahli AI & Reprodusibilitas Metodologi =
+{| class="wikitable"
+|-
+! ID
+| IJC-CAS-007
+|-
+! Mode
+| MODE 3 — CASSATION TRIAGE
+|-
+! Chamber / Domain
+| PIDANA / Pidana Khusus / Pembuktian Ilmiah
+|-
+! Reference
+| Berkas Kasasi No. 142 K/Pid.Sus/2026
+|-
+! Confidentiality
+| INTERNAL
+|-
+! Review status
+| NEEDS REVIEW
+|-
+! Verified
+| Cecep Mustafa, 2026-09-18 00:00:00
+|}
+
+== Definition ==
+Kewajiban hakim sebagai gatekeeper menguji reprodusibilitas model AI, versi build, dataset kalibrasi, serta batasan error rate.
+
+== Established ==
+Laporan ahli tidak menyertakan versi model detektor dan dataset evaluasi kalibrasi.
+
+== Supported inference ==
+Metodologi analisis AI tidak memenuhi standar reprodusibilitas forensik SWGDE.
+
+== Unknown / not established ==
+Apakah ketiadaan versi model disebabkan oleh sifat model proprietary tertutup.
+
+== Atomic claims ==
+
+[[Category:IJC Knowledge Objects]]
+[[Category:MODE_3_CASSATION_TRIAGE]]

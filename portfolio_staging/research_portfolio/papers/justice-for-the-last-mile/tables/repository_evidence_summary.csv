@@ -1,0 +1,13 @@
+Metric,Verified_Value,Source
+Repository URL,https://github.com/bsdkijc-dev/justice-for-the-last-mile,GitHub API
+Primary Language,Python,GitHub API
+License,MIT,GitHub API
+Total Files,16,Local Clone Audit
+Python Modules (.py),1,Local Clone Audit
+JS/Apps Script (.js/.gs),0,Local Clone Audit
+CSV Datasets (.csv),0,Local Clone Audit
+Jupyter Notebooks (.ipynb),0,Local Clone Audit
+Test Files,1,Local Clone Audit
+Sandbox Pytest Result,1 passed in 0.06s,Live Sandbox Execution
+Verified Zenodo DOIs,None,CITATION.cff
+Verified Kaggle DOIs,10.34740/kaggle/dsv/22664938,CITATION.cff

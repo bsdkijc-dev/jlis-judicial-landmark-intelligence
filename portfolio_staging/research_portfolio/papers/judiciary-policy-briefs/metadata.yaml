@@ -1,0 +1,32 @@
+paper_id: jud-briefs-009
+repository_name: judiciary-policy-briefs
+repository_url: https://github.com/bsdkijc-dev/judiciary-policy-briefs
+title: 'From Court Statistics to Evidence-Based Justice Policy: Reproducible Policy
+  Briefs and Verified Caseload Datasets for Indonesia'
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Empirical Research Paper
+keywords:
+- Empirical Research Paper
+- Indonesian Judiciary
+- Judicial Open Data
+abstract: 'This empirical research paper examines Judicial policy briefs often rely
+  on opaque, non-reproducible caseload statistics detached from underlying raw datasets.
+  Grounded directly in the `judiciary-policy-briefs` repository (121 files; primary
+  language: Python), we address the research question: How can Indonesian court caseload
+  statistics be transformed into auditable, reproducible policy briefs (PB-JUD-2026-001)?
+  The implemented artifact comprises 6 Python modules, 0 JavaScript/Apps Script files,
+  23 structured CSV datasets, and 5 Jupyter notebooks. Technical verification in a
+  clean sandbox environment recorded: No automated pytest suite is present in the
+  repository. We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (Missing LICENSE and automated pytest suite; requires
+  explicit license selection before journal submission.) without extrapolating unverified
+  empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Indonesian Journal of Law and Economics Review / Policy & Internet
+doi: null
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/judiciary-policy-briefs
+dataset_url: null
+last_verified: '2026-12-03'

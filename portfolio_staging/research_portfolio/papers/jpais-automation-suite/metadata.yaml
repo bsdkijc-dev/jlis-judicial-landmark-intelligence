@@ -1,0 +1,36 @@
+paper_id: jpais-auto-005
+repository_name: jpais-automation-suite
+repository_url: https://github.com/bsdkijc-dev/jpais-automation-suite
+title: Automating Judicial Knowledge Workflows Through Google Apps Script and AI-Assisted
+  Package Generation
+authors:
+- Cecep Mustafa
+year: 2026
+paper_type: Software Paper
+keywords:
+- clasp
+- document-workflow
+- google-apps-script
+- javascript
+- jpais
+- knowledge-management
+abstract: 'This software paper examines Judicial researchers and policy analysts spend
+  excessive manual effort formatting, packaging, and syncing knowledge across Google
+  Workspace. Grounded directly in the `jpais-automation-suite` repository (28 files;
+  primary language: JavaScript), we address the research question: How can Google
+  Apps Script (.gs) automation standardize judicial document processing and knowledge
+  package generation? The implemented artifact comprises 0 Python modules, 15 JavaScript/Apps
+  Script files, 0 structured CSV datasets, and 0 Jupyter notebooks. Technical verification
+  in a clean sandbox environment recorded: No automated pytest suite is present in
+  the repository. We document the implemented architecture, data provenance, verified
+  outputs, and explicit limitations (No automated offline unit test suite for .gs
+  files in sandbox; GitHub Pages endpoint requires cleanup; requires live Google Workspace
+  runtime.) without extrapolating unverified empirical claims.'
+manuscript_status: Manuscript in Preparation
+journal_target: Journal of Open Source Software (JOSS) / Information Processing &
+  Management
+doi: 10.5281/zenodo.24419989
+publication_url: null
+code_url: https://github.com/bsdkijc-dev/jpais-automation-suite
+dataset_url: null
+last_verified: '2026-12-03'
